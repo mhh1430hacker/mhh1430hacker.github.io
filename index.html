@@ -1,204 +1,286 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>تحليل المعضلة الأخلاقية: الأمانة مقابل الولاء</title>
+    <title>Consent Guardian — Official Privacy Policy</title>
+    <meta name="description" content="Official Privacy Policy for Consent Guardian browser extension and Android application by AINEX.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
     <style>
-        /* استيراد خط عربي جميل للقراءة */
-        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
-
-        body {
-            font-family: 'Cairo', 'Arial', sans-serif;
-            background-color: #f4f7f6;
-            color: #333;
-            line-height: 1.8;
-            padding: 20px;
+        :root {
+            --bg: #0b0f19;
+            --surface: #131d31;
+            --surface-hover: #1b2947;
+            --border: #223354;
+            --text: #f3f4f6;
+            --text-muted: #9ca3af;
+            --accent: #38bdf8;
+            --accent-glow: rgba(56, 189, 248, 0.15);
+            --radius: 12px;
         }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
         .container {
             max-width: 900px;
             margin: 0 auto;
-            background-color: #ffffff;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
-            /* ظل أنيق */
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 3rem 2.5rem;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
         }
-
-        h1 {
-            color: #0b2d45;
-            text-align: center;
-            border-bottom: 4px solid #007bff;
-            /* شريط أزرق تحت العنوان */
-            padding-bottom: 15px;
-            margin-bottom: 30px;
-            font-size: 30px;
+        header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 2rem;
+            margin-bottom: 2.5rem;
         }
-
-        h2 {
-            color: #007bff;
-            border-right: 6px solid #ffc107;
-            /* شريط أصفر لتمييز الأقسام */
-            padding-right: 15px;
-            margin-top: 35px;
-            margin-bottom: 20px;
-            font-size: 24px;
-        }
-
-        h3 {
-            color: #495057;
-            font-size: 20px;
-            margin-top: 25px;
-            border-bottom: 1px dashed #e9ecef;
-            padding-bottom: 5px;
-        }
-
-        .option-box {
-            border: 1px solid #dee2e6;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 8px;
-            transition: all 0.3s ease;
-            background-color: #fcfcfc;
-        }
-
-        .option-box:hover {
-            box-shadow: 0 4px 12px rgba(0, 123, 255, 0.1);
-            border-color: #007bff;
-        }
-
-        .pros,
-        .cons {
-            list-style: none;
-            padding-right: 0;
-            margin-top: 10px;
-        }
-
-        .pros li {
-            color: #1a8f3b;
-            /* أخضر غامق */
-            font-weight: 600;
-        }
-
-        .cons li {
-            color: #dc3545;
-            /* أحمر للخطر */
-            font-weight: 600;
-        }
-
-        .pros li::before {
-            content: "✅";
-            margin-left: 10px;
-        }
-
-        .cons li::before {
-            content: "❌";
-            margin-left: 10px;
-        }
-
-        .balanced-decision {
-            background-color: #e9f7ff;
-            /* خلفية فاتحة للقرار النهائي */
-            border-right: 8px solid #007bff;
-            padding: 25px;
-            border-radius: 10px;
-            margin-top: 30px;
-        }
-
-        .balanced-decision strong {
-            color: #0b2d45;
-            font-size: 22px;
-            display: block;
-            margin-bottom: 10px;
+        .brand {
+            font-size: 0.875rem;
             font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+            display: inline-block;
+            background: var(--accent-glow);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
         }
-
-        .action-point {
-            background-color: #ffffff;
-            border-radius: 5px;
-            padding: 10px;
-            margin-bottom: 10px;
-            border-left: 3px solid #ffc107;
-            font-weight: 500;
+        h1 {
+            font-size: 2.25rem;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 1rem;
         }
-
-        .footer-text {
-            margin-top: 30px;
-            padding-top: 15px;
-            border-top: 1px dashed #dee2e6;
+        .meta {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #fff;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--accent);
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        p, ul {
+            margin-bottom: 1rem;
+            color: #d1d5db;
+        }
+        ul {
+            padding-left: 1.5rem;
+        }
+        li {
+            margin-bottom: 0.5rem;
+        }
+        strong {
+            color: #fff;
+        }
+        .lang-switch {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            justify-content: flex-end;
+        }
+        .lang-btn {
+            background: var(--surface-hover);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+        .lang-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+        .section-ar { display: none; direction: rtl; text-align: right; }
+        .section-en { display: block; direction: ltr; text-align: left; }
+        footer {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
             text-align: center;
-            font-size: 16px;
-            color: #6c757d;
-            font-style: italic;
+            color: var(--text-muted);
+            font-size: 0.875rem;
         }
     </style>
 </head>
-
 <body>
     <div class="container">
-        <h1>الإجابة الأولى: الخطة النهائية</h1>
-
-        <h3>1️⃣ الخيارات المتاحة:</h3>
-
-        <div class="option-box">
-            <h3>المسار الأول: مواجهة المدير مباشرة</h3>
-
-            <ul class="pros">
-                <li>المميزات: حماية الشركة من الخسائر المستقبلية، الحفاظ على الأمانة والشفافية.</li>
-            </ul>
-
-            <ul class="cons">
-                <li>المخاطر: احتمال اتهامك بعدم الولاء، تضرر علاقتك بالمدير أو حتى فقدان الوظيفة.</li>
-            </ul>
+        <div class="lang-switch">
+            <button class="lang-btn" onclick="setLang('en')">English</button>
+            <button class="lang-btn" onclick="setLang('ar')">العربية</button>
         </div>
 
-        <div class="option-box">
-            <h3>المسار الثاني: الصمت والمسايرة</h3>
+        <!-- ENGLISH VERSION -->
+        <div id="content-en" class="section-en">
+            <header>
+                <div class="brand">AINEX — Consent Guardian</div>
+                <h1>Privacy Policy</h1>
+                <p class="meta"><strong>Product:</strong> Consent Guardian - Web Shield (Browser Extension & Android Application)<br>
+                <strong>Publisher/Brand:</strong> AINEX<br>
+                <strong>Required URL:</strong> https://ainex-ai.xyz/consent-guardian/privacy<br>
+                <strong>Effective Date:</strong> December 13, 2026</p>
+            </header>
 
-            <ul class="pros">
-                <li>المميزات: تجنب صدام مباشر مع المدير، الحفاظ على صورتك كموظف “مخلص”.</li>
-            </ul>
+            <main>
+                <p>AINEX ("we", "our", or "us") is deeply committed to protecting your privacy. This Privacy Policy governs the <strong>Consent Guardian - Web Shield</strong> browser extension (designed for Microsoft Edge and other Chromium browsers) and the <strong>Consent Guardian Android Application</strong> (APK). By installing, accessing, or using either product, you agree to the practices described in this policy.</p>
 
-            <ul class="cons">
-                <li>المخاطر: تحمل العار الجماعي، شعور بالذنب، تأثير سلبي على سمعتك إذا اكتشف الأمر لاحقًا.</li>
-            </ul>
+                <h2>1. Scope of Products Covered</h2>
+                <p>This policy applies specifically and exclusively to:</p>
+                <ul>
+                    <li><strong>Consent Guardian Browser Extension:</strong> A browser add-on that analyzes terms of service, privacy policies, cookie consent banners, and web tracking mechanisms locally on your device or via secure backend AI analysis.</li>
+                    <li><strong>Consent Guardian Android Application:</strong> A mobile application utilizing Android Accessibility Services and Foreground Services to assist users in intercepting, reviewing, and managing consent agreements and privacy notices on mobile.</li>
+                </ul>
+
+                <h2>2. Information We Collect and Process</h2>
+                <p>We adhere strictly to the principle of data minimization and transparency:</p>
+                <ul>
+                    <li><strong>Local Analysis Data:</strong> The text of privacy policies and terms of service you choose to analyze is processed primarily on-device using local heuristics and regex rules. No browsing history or personal documents are stored or transmitted by default.</li>
+                    <li><strong>Optional Cloud AI Analysis:</strong> If you explicitly request cloud-powered AI analysis of a legal document, the relevant text snippet and anonymized request metadata are transmitted securely over TLS to our backend API (`https://ainex-ai.xyz/api/v1/analyze`) to evaluate legal risks (such as forced arbitration or data sharing).</li>
+                    <li><strong>Installation Registration & Telemetry:</strong> When installed, the extension or app generates a secure anonymous installation ID and install secret to authenticate API requests and verify quota limits. No personal identifiers (such as name, email, or phone number) are linked to installations unless you voluntarily create an admin or backup account.</li>
+                    <li><strong>Android Accessibility Service Data:</strong> The Android application uses the Accessibility API solely to detect consent banners and privacy policy text on active screens to provide real-time warnings. We do not log passwords, financial transactions, private messaging, or sensitive keystrokes.</li>
+                </ul>
+
+                <h2>3. How We Use Information</h2>
+                <p>Collected information is used strictly for:</p>
+                <ul>
+                    <li>Providing real-time risk scores and summaries of privacy policies and consent banners.</li>
+                    <li>Maintaining backend service stability, rate-limiting, and quota management.</li>
+                    <li>Improving heuristic detection accuracy and AI security models.</li>
+                </ul>
+
+                <h2>4. Data Sharing and Third Parties</h2>
+                <p><strong>We do not sell, rent, or trade your personal data.</strong> We do not share your browsing history or legal document texts with advertisers or data brokers. Anonymized request payloads sent to our backend infrastructure are processed exclusively to return analysis results.</p>
+
+                <h2>5. Data Security & Retention</h2>
+                <p>All network communications between the extension/app and our servers are encrypted using modern Transport Layer Security (TLS 1.3). Installation tokens and cache items are stored securely using browser storage APIs (`chrome.storage.local`) or encrypted Android SharedPreferences. Installation data on our backend is retained only as long as the product remains installed or until deletion is requested.</p>
+
+                <h2>6. Your Choices and Rights</h2>
+                <p>You have full control over your data:</p>
+                <ul>
+                    <li>You can uninstall the browser extension or Android application at any time to immediately halt all local processing.</li>
+                    <li>You can clear local extension storage and cached analysis results directly from the extension popup or app settings.</li>
+                    <li>You may request complete removal of installation records by contacting our support team.</li>
+                </ul>
+
+                <h2>7. Children's Privacy</h2>
+                <p>Consent Guardian products are not directed at children under the age of 13. We do not knowingly collect personal information from children.</p>
+
+                <h2>8. Changes to This Privacy Policy</h2>
+                <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date. Continued use of the products after changes constitute acceptance of the revised policy.</p>
+
+                <h2>9. Contact Us</h2>
+                <p>If you have any questions or concerns regarding this Privacy Policy or our privacy practices, please contact us at:</p>
+                <p><strong>Email:</strong> privacy@ainex-ai.xyz</p>
+            </main>
         </div>
 
-        <div class="option-box">
-            <h3>المسار الثالث: تقديم حل وسط</h3>
+        <!-- ARABIC VERSION -->
+        <div id="content-ar" class="section-ar">
+            <header>
+                <div class="brand">أينكس — مراقب الموافقة (Consent Guardian)</div>
+                <h1>سياسة الخصوصية</h1>
+                <p class="meta"><strong>المنتج:</strong> مراقب الموافقة - درع الويب (إضافة المتصفح وتطبيق الأندرويد)<br>
+                <strong>الناشر/العلامة التجارية:</strong> AINEX<br>
+                <strong>الرابط المطلوب:</strong> https://ainex-ai.xyz/consent-guardian/privacy<br>
+                <strong>تاريخ السريان:</strong> 13 ديسمبر 2026</p>
+            </header>
 
-            <p><strong>التطبيق:</strong> توثيق المشكلة داخليًا بطريقة رسمية (مثل بريد إلكتروني محايد يحتوي الوقائع)، ثم
-                اقتراح حلول أو إصلاحات دون لوم مباشر.</p>
+            <main>
+                <p>تلتزم مؤسسة أينكس ("نحن" أو "خاصتنا") التزاماً راسخاً بحماية خصوصيتك. تحكم سياسة الخصوصية هذه إضافة المتصفح <strong>Consent Guardian - Web Shield</strong> (المصممة لمتصفح Microsoft Edge وغيره من متصفحات Chromium) وتطبيق <strong>Consent Guardian Android Application</strong>. من خلال تثبيت أو استخدام أي من المنتجين، فإنك توافق على الممارسات الموضحة في هذه السياسة.</p>
 
-            <ul class="pros">
-                <li>المميزات: تحمي نفسك، ترفع وعي الإدارة، تقلل الخسائر المستقبلية.</li>
-            </ul>
+                <h2>1. نطاق المنتجات المشمولة</h2>
+                <p>تنطبق هذه السياسة حصرياً على:</p>
+                <ul>
+                    <li><strong>إضافة المتصفح Consent Guardian:</strong> أضافة تقوم بتحليل شروط الخدمة، سياسات الخصوصية، لافتات موافقة ملفات تعريف الارتباط، وآليات التتبع محلياً على جهازك أو عبر تحليل الذكاء الاصطناعي الآمن للخادم.</li>
+                    <li><strong>تطبيق الأندرويد Consent Guardian:</strong> تطبيق جوال يستخدم خدمات إمكانية الوصول (Accessibility Services) وخدمات المقدمة (Foreground Services) لمساعدة المستخدمين في اعتراض ومراجعة وإدارة اتفاقيات الموافقة وإشعارات الخصوصية على الأجهزة المحمولة.</li>
+                </ul>
 
-            <ul class="cons">
-                <li>المخاطر: قد يُفهم بشكل جزئي كتحايل، لكنه أقل خطورة من المواجهة المباشرة.</li>
-            </ul>
+                <h2>2. البيانات التي نجمعها ونعالجها</h2>
+                <p>نلتزم بدقة بمبدأ تقليل البيانات إلى الحد الأدنى والشفافية التامة:</p>
+                <ul>
+                    <li><strong>بيانات التحليل المحلي:</strong> يتم معالجة نصوص سياسات الخصوصية وشروط الخدمة التي تختار تحليلها محلياً على جهازك باستخدام القواعد البرمجية. لا يتم تخزين أو نقل أي محفوظات تصفح أو مستندات شخصية بشكل افتراضي.</li>
+                    <li><strong>التحليل الاختياري عبر السحابة:</strong> إذا طلبت صراحةً تحليل مستند قانوني عبر الذكاء الاصطناعي السحابي، يتم إرسال نص المقتطف المعني وبيانات التعريف المشفرة بأمان عبر بروتوكول TLS إلى واجهة برمجة التطبيقات الخاصة بنا (`https://ainex-ai.xyz/api/v1/analyze`) لتقييم المخاطر القانونية (مثل التحكيم الإلزامي أو مشاركة البيانات).</li>
+                    <li><strong>تسجيل التثبيت والقياسات التقنية:</strong> عند التثبيت، تُنشئ الإضافة أو التطبيق معرّف تثبيت مجهول وآمن مصادق عليه للتحقق من طلبات واجهة برمجة التطبيقات وحدود الحصة. لا يتم ربط أي معرفات شخصية (مثل الاسم أو البريد الإلكتروني أو رقم الهاتف) بالتثبيتات ما لم تقم بإنشاء حساب إداري أو احتياطي طواعية.</li>
+                    <li><strong>بيانات خدمة إمكانية الوصول في أندرويد:</strong> يستخدم تطبيق الأندرويد واجهة برمجة التطبيقات Accessibility API حصرياً للكشف عن لافتات الموافقة ونصوص سياسة الخصوصية على الشاشات النشطة لتوفير تحذيرات في الوقت الفعلي. نحن لا نسجل كلمات المرور أو المعاملات المالية أو الرسائل الخاصة أو ضغطات المفاتيح الحساسة.</li>
+                </ul>
+
+                <h2>3. كيف نستخدم المعلومات</h2>
+                <p>تُستخدم المعلومات المعروضة حصرياً للأغراض التالية:</p>
+                <ul>
+                    <li>تقديم تقييمات المخاطر والملخصات في الوقت الفعلي لسياسات الخصوصية ولافتات الموافقة.</li>
+                    <li>الحفاظ على استقرار خدمة الخلفية، وتحديد معدل الطلبات، وإدارة الحصص.</li>
+                    <li>تحسين دقة الكشف الاستدلالي ونماذج أمان الذكاء الاصطناعي.</li>
+                </ul>
+
+                <h2>4. مشاركة البيانات وأطراف ثالثة</h2>
+                <p><strong>نحن لا نبيع أو نؤجر أو نتاجر ببياناتك الشخصية.</strong> نحن لا نشارك سجل التصفح الخاص بك أو نصوص المستندات القانونية مع المعلنين أو وسطاء البيانات. تتم معالجة حمولات الطلبات المجهولة المرسلة إلى البنية الأساسية للخادم حصرياً لإجبار نتائج التحليل.</p>
+
+                <h2>5. أمان البيانات والاحتفاظ بها</h2>
+                <p>يتم تشفير جميع الاتصالات الشبكية بين الإضافة/التطبيق وخوادم باستخدام أحدث تقنيات طبقة الأمان (TLS 1.3). تُحفظ رموز التثبيت وعناصر التخزين المؤقت بشكل آمن باستخدام واجهات تخزين المتصفح (`chrome.storage.local`) أو تفضيلات أندرويد المشفرة (SharedPreferences). يتم الاحتفاظ ببيانات التثبيت على الخادم طالما ظل المنتج مثبتاً أو حتى يتم طلب الحذف.</p>
+
+                <h2>6. خياراتك وحقوقك</h2>
+                <p>لديك تحكم كامل في بياناتك:</p>
+                <ul>
+                    <li>يمكنك إلغاء تثبيت إضافة المتصفح أو تطبيق الأندرويد في أي وقت لإيقاف المعالجة المحلية فوراً.</li>
+                    <li>يمكنك مسح التخزين المحلي للإضافة ونتائج التحليل المخزنة مؤقتاً مباشرة من نافذة الإضافة المنبثقة أو إعدادات التطبيق.</li>
+                    <li>يمكنك طلب الإزالة الكاملة لسجلات التثبيت عن طريق الاتصال بفريق الدعم الفني لدينا.</li>
+                </ul>
+
+                <h2>7. خصوصية الأطفال</h2>
+                <p>لا تستهدف منتجات Consent Guardian الأطفال دون سن 13 عاماً. نحن لا نجمع عن عمد معلومات شخصية من الأطفال.</p>
+
+                <h2>8. التغييرات على سياسة الخصوصية هذه</h2>
+                <p>قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم نشر أي تغييرات على هذه الصفحة مع تحديث تاريخ السريان. الاستمرار في استخدام المنتجات بعد التغييرات يعتبر قبولاً للسياسة المعدلة.</p>
+
+                <h2>9. اتصل بنا</h2>
+                <p>إذا كان لديك أي أسئلة أو استفسارات بخصوص سياسة الخصوصية هذه أو ممارسات الخصوصية الخاصة بنا، يجوز لك الاتصال بنا عبر:</p>
+                <p><strong>البريد الإلكتروني:</strong> privacy@ainex-ai.xyz</p>
+            </main>
         </div>
 
-        <h2>2️⃣ القرار المتوازن</h2>
-
-        <div class="balanced-decision">
-            <strong>أفضل مسار عملي:</strong>
-
-            <div class="action-point">توثيق الوقائع: احتفظ بسجلات دقيقة للخسارة والأسباب.</div>
-
-            <div class="action-point">اقتراح حلول عملية: ركّز على كيفية إصلاح الخطأ ومنع تكراره بدل توجيه اللوم المباشر.
-            </div>
-
-            <div class="action-point">المتابعة الرسمية إذا لزم الأمر: عبر الإدارة العليا أو قسم التدقيق، بدون مواجهة
-                مباشرة.</div>
-        </div>
-
-        <p class="footer-text">بهالطريقة تحمي نفسك وتتحلى بالشفافية المهنية، وتخفف من العار الجماعي، وتبقى بعيد عن
-            الاتهام بعدم الولاء.</p>
-
+        <footer>
+            <p>&copy; 2026 AINEX. All rights reserved.</p>
+        </footer>
     </div>
-</body>
 
+    <script>
+        function setLang(lang) {
+            const en = document.getElementById('content-en');
+            const ar = document.getElementById('content-ar');
+            if (lang === 'ar') {
+                en.style.display = 'none';
+                ar.style.display = 'block';
+                localStorage.setItem('cg_lang', 'ar');
+            } else {
+                ar.style.display = 'none';
+                en.style.display = 'block';
+                localStorage.setItem('cg_lang', 'en');
+            }
+        }
+        const saved = localStorage.getItem('cg_lang');
+        if (saved === 'ar') setLang('ar');
+    </script>
+</body>
 </html>
